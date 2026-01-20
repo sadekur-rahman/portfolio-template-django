@@ -1,4 +1,4 @@
-# Smart Expense Tracker (Python)
+# Personal Portfolio (Django)
 
 A clean and beginner-friendly personal portfolio built with Django.
 
